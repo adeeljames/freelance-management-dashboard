@@ -1,0 +1,1 @@
+import "./globals.css";export const metadata={title:"Freelance Desk",description:"Your freelance business, in one clear workspace."};export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
